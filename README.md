@@ -1,4 +1,4 @@
-# Arpit Kumar — Deeloper Portfolio
+# Arpit Kumar — Developer Portfolio
 
 > B.Tech Artificial Intelligence & Machine Learning Student | Aspiring Software Developer
 
