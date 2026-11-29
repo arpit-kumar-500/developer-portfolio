@@ -1,4 +1,4 @@
-# Arpit Kumar — Deeloper Portfolio
+# Arpit Kumar — Developer Portfolio
 
 > B.Tech Artificial Intelligence & Machine Learning Student | Aspiring Software Developer
 
@@ -26,21 +26,11 @@
 
 ## Learning Roadmap
 
-- Strengthen programming fundamentals.
-- Improve Data Structures and Algorithms.
-- Learn advanced Pyhon and C++.
-- Explore Artificial Intelligence and Machine Learning.
-- Build practical software development projects.
-
----
+See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my learning roadmap.
 
 ## Progress Tracker
 
-- Git and GitHub fundamentals
-- Linux command-line operations
-- Python programming fundamentals
-- C++ programming and DSA
-- Hands-on academic projects
+See [PROGRESS.md](./PROGRESS.md) for my coding and development progress.
 
 ---
 
